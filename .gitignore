@@ -1,0 +1,8 @@
+# Ignore all log and temporary files
+*.log
+*.tmp
+
+# Ignore the 'build' and 'node_modules' folders
+build/
+node_modules/
+.env
